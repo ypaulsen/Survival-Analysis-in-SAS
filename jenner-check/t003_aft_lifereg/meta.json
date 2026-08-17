@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_aft_lifereg",
+  "source_file": "Accelerated_Failure_Time_Model_Homework_Assignment_code.sas",
+  "source_blob_sha": "de5a4f73ccae44c29697088d870a6f8cbcd190af",
+  "source_commit": "fdf0259f5cb68b1ee58777dbc64c474b133e8db9",
+  "notes": "Leukemia AFT homework: derives a 4-level 'type' covariate, PROC LIFETEST stratified by type, and a PROC LIFEREG Weibull fit (the distribution the author settled on) plus a probplot and Cox-Snell residual check via a second PROC LIFETEST. Self-contained inline DATALINES. Trimmed to stay inside the hosted API's per-run time budget: dropped the PROC GPLOT distribution-shape check, exploratory log-normal/log-logistic PROC LIFEREG fits, a redundant second Weibull fit, and two generalized-gamma PROC LIFEREG fits the author's own comment notes fail to converge. Also removed a stray SYMBOL1 statement inside a PROC LIFETEST block (Accelerated_Failure_Time_Model_Homework_Assignment_code.sas line 178) -- SYMBOL1 is a global SAS/GRAPH statement, not a PROC LIFETEST statement, so it does not parse there in real SAS either; confirmed against the local SAS 9.4 PROC LIFETEST statement list (BY/FREQ/ID/STRATA/TEST/TIME/WEIGHT only)."
+}

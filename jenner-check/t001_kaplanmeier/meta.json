@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_kaplanmeier",
+  "source_file": "KaplanMeier.sas",
+  "source_blob_sha": "531f3e5fe3bf1208254ec7540e065043c507bff4",
+  "source_commit": "fdf0259f5cb68b1ee58777dbc64c474b133e8db9",
+  "notes": "Klein & Moeschberger lymphoma presentation example: PROC LIFETEST (Kaplan-Meier + Nelson-Aalen + life-table), PROC PRINT, PROC SGPLOT. Self-contained inline DATALINES, no substitution needed. Dropped one PROC SGPLOT block (series y=logH x=lday) that references a variable name typo in the author's own code (lday vs. the created lDays) -- confirmed this is the author's own bug, not a Jenner issue, since the variable genuinely does not exist on WORK.A2. All other logic, PROC options, and output semantics preserved exactly as authored."
+}

@@ -1,0 +1,70 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA valung
+
+NOTE: Processing inline DATALINES (137 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote valung (100 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=valung
+
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: DATA lung
+
+
+NOTE: Read 100 rows from valung.
+NOTE: Wrote lung (100 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lung
+
+
+NOTE: Read 100 rows from lung.
+NOTE: Wrote lung (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=lung
+
+NOTE: PROC PRINT completed: 100 observations printed, 9 variables
+NOTE: PROC LIFETEST data=lung
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: OUTSURV dataset 'a1' written to: /tmp/work/r_05e4d4511ff24528b2a4474cd186840e/work/280b3b33-127a-4f76-9384-012ee50ea7e1/a1.avro
+NOTE: ODS plot written: survival_strata.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: PROC PHREG data=lung
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: DATA lung2
+
+
+NOTE: Read 100 rows from lung.
+NOTE: Wrote lung2 (100 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=lung2
+
+NOTE: PROC PRINT completed: 100 observations printed, 10 variables
+NOTE: PROC PHREG data=lung2
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: DATA null
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote null (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PHREG data=lung2
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper

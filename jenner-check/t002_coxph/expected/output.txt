@@ -1,0 +1,490 @@
+
+  Obs     therapy        cell        dead  prior    t  kps  diagtime  age
+-----  ----------  ----------  ----------  -----  ---  ---  --------  ---
+    1  "standard"  "Squamous"  "dead"      "no"    72   60         7   69
+    2  "standard"  "Squamous"  "dead"      "yes"  411   70         5   64
+    3  "standard"  "Squamous"  "dead"      "no"   228   60         3   38
+    4  "standard"  "Squamous"  "dead"      "yes"  126   60         9   63
+    5  "standard"  "Squamous"  "dead"      "yes"  118   70        11   65
+    6  "standard"  "Squamous"  "dead"      "no"    10   20         5   49
+    7  "standard"  "Squamous"  "dead"      "yes"   82   40        10   69
+    8  "standard"  "Squamous"  "dead"      "no"   110   80        29   68
+    9  "standard"  "Squamous"  "dead"      "no"   314   50        18   43
+   10  "standard"  "Squamous"  "censored"  "no"   100   70         6   70
+   11  "standard"  "Squamous"  "dead"      "no"    42   60         4   81
+   12  "standard"  "Squamous"  "dead"      "yes"    8   40        58   63
+   13  "standard"  "Squamous"  "dead"      "no"   144   30         4   63
+   14  "standard"  "Squamous"  "censored"  "yes"   25   80         9   52
+   15  "standard"  "Squamous"  "dead"      "yes"   11   70        11   48
+   16  "standard"  "Small"     "dead"      "no"    30   60         3   61
+   17  "standard"  "Small"     "dead"      "no"   384   60         9   42
+   18  "standard"  "Small"     "dead"      "no"     4   40         2   35
+   19  "standard"  "Small"     "dead"      "yes"   54   80         4   63
+   20  "standard"  "Small"     "dead"      "no"    13   60         4   56
+   21  "standard"  "Small"     "censored"  "no"   123   40         3   55
+   22  "standard"  "Small"     "censored"  "no"    97   60         5   67
+   23  "standard"  "Small"     "dead"      "yes"  153   60        14   63
+   24  "standard"  "Small"     "dead"      "no"    59   30         2   65
+   25  "standard"  "Small"     "dead"      "no"   117   80         3   46
+   26  "standard"  "Small"     "dead"      "yes"   16   30         4   53
+   27  "standard"  "Small"     "dead"      "no"   151   50        12   69
+   28  "standard"  "Small"     "dead"      "no"    22   60         4   68
+   29  "standard"  "Small"     "dead"      "yes"   56   80        12   43
+   30  "standard"  "Small"     "dead"      "yes"   21   40         2   55
+   31  "standard"  "Small"     "dead"      "no"    18   20        15   42
+   32  "standard"  "Small"     "dead"      "no"   139   80         2   64
+   33  "standard"  "Small"     "dead"      "no"    20   30         5   65
+   34  "standard"  "Small"     "dead"      "no"    31   75         3   65
+   35  "standard"  "Small"     "dead"      "no"    52   70         2   55
+   36  "standard"  "Small"     "dead"      "yes"  287   60        25   66
+   37  "standard"  "Small"     "dead"      "no"    18   30         4   60
+   38  "standard"  "Small"     "dead"      "no"    51   60         1   67
+   39  "standard"  "Small"     "dead"      "no"   122   80        28   53
+   40  "standard"  "Small"     "dead"      "no"    27   60         8   62
+   41  "standard"  "Small"     "dead"      "no"    54   70         1   67
+   42  "standard"  "Small"     "dead"      "no"     7   50         7   72
+   43  "standard"  "Small"     "dead"      "no"    63   50        11   48
+   44  "standard"  "Small"     "dead"      "no"   392   40         4   68
+   45  "standard"  "Small"     "dead"      "yes"   10   40        23   67
+   46  "standard"  "Adeno"     "dead"      "yes"    8   20        19   61
+   47  "standard"  "Adeno"     "dead"      "no"    92   70        10   60
+   48  "standard"  "Adeno"     "dead"      "no"    35   40         6   62
+   49  "standard"  "Adeno"     "dead"      "no"   117   80         2   38
+   50  "standard"  "Adeno"     "dead"      "no"   132   80         5   50
+   51  "standard"  "Adeno"     "dead"      "yes"   12   50         4   63
+   52  "standard"  "Adeno"     "dead"      "no"   162   80         5   64
+   53  "standard"  "Adeno"     "dead"      "no"     3   30         3   43
+   54  "standard"  "Adeno"     "dead"      "no"    95   80         4   34
+   55  "standard"  "Large"     "dead"      "yes"  177   50        16   66
+   56  "standard"  "Large"     "dead"      "no"   162   80         5   62
+   57  "standard"  "Large"     "dead"      "no"   216   50        15   52
+   58  "standard"  "Large"     "dead"      "no"   553   70         2   47
+   59  "standard"  "Large"     "dead"      "no"   278   60        12   63
+   60  "standard"  "Large"     "dead"      "yes"   12   40        12   68
+   61  "standard"  "Large"     "dead"      "no"   260   80         5   45
+   62  "standard"  "Large"     "dead"      "yes"  200   80        12   41
+   63  "standard"  "Large"     "dead"      "no"   156   70         2   66
+   64  "standard"  "Large"     "censored"  "no"   182   90         2   62
+   65  "standard"  "Large"     "dead"      "no"   143   90         8   60
+   66  "standard"  "Large"     "dead"      "no"   105   80        11   66
+   67  "standard"  "Large"     "dead"      "no"   103   80         5   38
+   68  "standard"  "Large"     "dead"      "yes"  250   70         8   53
+   69  "standard"  "Large"     "dead"      "yes"  100   60        13   37
+   70  "test"      "Squamous"  "dead"      "yes"  999   90        12   54
+   71  "test"      "Squamous"  "dead"      "no"   112   80         6   60
+   72  "test"      "Squamous"  "censored"  "no"    87   80         3   48
+   73  "test"      "Squamous"  "censored"  "yes"  231   50         8   52
+   74  "test"      "Squamous"  "dead"      "no"   242   50         1   70
+   75  "test"      "Squamous"  "dead"      "yes"  991   70         7   50
+   76  "test"      "Squamous"  "dead"      "no"   111   70         3   62
+   77  "test"      "Squamous"  "dead"      "yes"    1   20        21   65
+   78  "test"      "Squamous"  "dead"      "no"   587   60         3   58
+   79  "test"      "Squamous"  "dead"      "no"   389   90         2   62
+   80  "test"      "Squamous"  "dead"      "no"    33   30         6   64
+   81  "test"      "Squamous"  "dead"      "no"    25   20        36   63
+   82  "test"      "Squamous"  "dead"      "no"   357   70        13   58
+   83  "test"      "Squamous"  "dead"      "no"   467   90         2   64
+   84  "test"      "Squamous"  "dead"      "yes"  201   80        28   52
+   85  "test"      "Squamous"  "dead"      "no"     1   50         7   35
+   86  "test"      "Squamous"  "dead"      "no"    30   70        11   63
+   87  "test"      "Squamous"  "dead"      "yes"   44   60        13   70
+   88  "test"      "Squamous"  "dead"      "no"   283   90         2   51
+   89  "test"      "Squamous"  "dead"      "yes"   15   50        13   40
+   90  "test"      "Small"     "dead"      "no"    25   30         2   69
+   91  "test"      "Small"     "censored"  "yes"  103   70        22   36
+   92  "test"      "Small"     "dead"      "no"    21   20         4   71
+   93  "test"      "Small"     "dead"      "no"    13   30         2   62
+   94  "test"      "Small"     "dead"      "no"    87   60         2   60
+   95  "test"      "Small"     "dead"      "yes"    2   40        36   44
+   96  "test"      "Small"     "dead"      "yes"   20   30         9   54
+   97  "test"      "Small"     "dead"      "no"     7   20        11   66
+   98  "test"      "Small"     "dead"      "no"    24   60         8   49
+   99  "test"      "Small"     "dead"      "no"    99   70         3   72
+  100  "test"      "Small"     "dead"      "no"     8   80         2   68
+
+  Obs     therapy        cell        dead  prior    t  kps  diagtime  age  dead_int
+-----  ----------  ----------  ----------  -----  ---  ---  --------  ---  --------
+    1  "standard"  "Squamous"  "dead"      "no"    72   60         7   69         0
+    2  "standard"  "Squamous"  "dead"      "yes"  411   70         5   64         0
+    3  "standard"  "Squamous"  "dead"      "no"   228   60         3   38         0
+    4  "standard"  "Squamous"  "dead"      "yes"  126   60         9   63         0
+    5  "standard"  "Squamous"  "dead"      "yes"  118   70        11   65         0
+    6  "standard"  "Squamous"  "dead"      "no"    10   20         5   49         0
+    7  "standard"  "Squamous"  "dead"      "yes"   82   40        10   69         0
+    8  "standard"  "Squamous"  "dead"      "no"   110   80        29   68         0
+    9  "standard"  "Squamous"  "dead"      "no"   314   50        18   43         0
+   10  "standard"  "Squamous"  "censored"  "no"   100   70         6   70         0
+   11  "standard"  "Squamous"  "dead"      "no"    42   60         4   81         0
+   12  "standard"  "Squamous"  "dead"      "yes"    8   40        58   63         0
+   13  "standard"  "Squamous"  "dead"      "no"   144   30         4   63         0
+   14  "standard"  "Squamous"  "censored"  "yes"   25   80         9   52         0
+   15  "standard"  "Squamous"  "dead"      "yes"   11   70        11   48         0
+   16  "standard"  "Small"     "dead"      "no"    30   60         3   61         0
+   17  "standard"  "Small"     "dead"      "no"   384   60         9   42         0
+   18  "standard"  "Small"     "dead"      "no"     4   40         2   35         0
+   19  "standard"  "Small"     "dead"      "yes"   54   80         4   63         0
+   20  "standard"  "Small"     "dead"      "no"    13   60         4   56         0
+   21  "standard"  "Small"     "censored"  "no"   123   40         3   55         0
+   22  "standard"  "Small"     "censored"  "no"    97   60         5   67         0
+   23  "standard"  "Small"     "dead"      "yes"  153   60        14   63         0
+   24  "standard"  "Small"     "dead"      "no"    59   30         2   65         0
+   25  "standard"  "Small"     "dead"      "no"   117   80         3   46         0
+   26  "standard"  "Small"     "dead"      "yes"   16   30         4   53         0
+   27  "standard"  "Small"     "dead"      "no"   151   50        12   69         0
+   28  "standard"  "Small"     "dead"      "no"    22   60         4   68         0
+   29  "standard"  "Small"     "dead"      "yes"   56   80        12   43         0
+   30  "standard"  "Small"     "dead"      "yes"   21   40         2   55         0
+   31  "standard"  "Small"     "dead"      "no"    18   20        15   42         0
+   32  "standard"  "Small"     "dead"      "no"   139   80         2   64         0
+   33  "standard"  "Small"     "dead"      "no"    20   30         5   65         0
+   34  "standard"  "Small"     "dead"      "no"    31   75         3   65         0
+   35  "standard"  "Small"     "dead"      "no"    52   70         2   55         0
+   36  "standard"  "Small"     "dead"      "yes"  287   60        25   66         0
+   37  "standard"  "Small"     "dead"      "no"    18   30         4   60         0
+   38  "standard"  "Small"     "dead"      "no"    51   60         1   67         0
+   39  "standard"  "Small"     "dead"      "no"   122   80        28   53         0
+   40  "standard"  "Small"     "dead"      "no"    27   60         8   62         0
+   41  "standard"  "Small"     "dead"      "no"    54   70         1   67         0
+   42  "standard"  "Small"     "dead"      "no"     7   50         7   72         0
+   43  "standard"  "Small"     "dead"      "no"    63   50        11   48         0
+   44  "standard"  "Small"     "dead"      "no"   392   40         4   68         0
+   45  "standard"  "Small"     "dead"      "yes"   10   40        23   67         0
+   46  "standard"  "Adeno"     "dead"      "yes"    8   20        19   61         0
+   47  "standard"  "Adeno"     "dead"      "no"    92   70        10   60         0
+   48  "standard"  "Adeno"     "dead"      "no"    35   40         6   62         0
+   49  "standard"  "Adeno"     "dead"      "no"   117   80         2   38         0
+   50  "standard"  "Adeno"     "dead"      "no"   132   80         5   50         0
+   51  "standard"  "Adeno"     "dead"      "yes"   12   50         4   63         0
+   52  "standard"  "Adeno"     "dead"      "no"   162   80         5   64         0
+   53  "standard"  "Adeno"     "dead"      "no"     3   30         3   43         0
+   54  "standard"  "Adeno"     "dead"      "no"    95   80         4   34         0
+   55  "standard"  "Large"     "dead"      "yes"  177   50        16   66         0
+   56  "standard"  "Large"     "dead"      "no"   162   80         5   62         0
+   57  "standard"  "Large"     "dead"      "no"   216   50        15   52         0
+   58  "standard"  "Large"     "dead"      "no"   553   70         2   47         0
+   59  "standard"  "Large"     "dead"      "no"   278   60        12   63         0
+   60  "standard"  "Large"     "dead"      "yes"   12   40        12   68         0
+   61  "standard"  "Large"     "dead"      "no"   260   80         5   45         0
+   62  "standard"  "Large"     "dead"      "yes"  200   80        12   41         0
+   63  "standard"  "Large"     "dead"      "no"   156   70         2   66         0
+   64  "standard"  "Large"     "censored"  "no"   182   90         2   62         0
+   65  "standard"  "Large"     "dead"      "no"   143   90         8   60         0
+   66  "standard"  "Large"     "dead"      "no"   105   80        11   66         0
+   67  "standard"  "Large"     "dead"      "no"   103   80         5   38         0
+   68  "standard"  "Large"     "dead"      "yes"  250   70         8   53         0
+   69  "standard"  "Large"     "dead"      "yes"  100   60        13   37         0
+   70  "test"      "Squamous"  "dead"      "yes"  999   90        12   54         0
+   71  "test"      "Squamous"  "dead"      "no"   112   80         6   60         0
+   72  "test"      "Squamous"  "censored"  "no"    87   80         3   48         0
+   73  "test"      "Squamous"  "censored"  "yes"  231   50         8   52         0
+   74  "test"      "Squamous"  "dead"      "no"   242   50         1   70         0
+   75  "test"      "Squamous"  "dead"      "yes"  991   70         7   50         0
+   76  "test"      "Squamous"  "dead"      "no"   111   70         3   62         0
+   77  "test"      "Squamous"  "dead"      "yes"    1   20        21   65         0
+   78  "test"      "Squamous"  "dead"      "no"   587   60         3   58         0
+   79  "test"      "Squamous"  "dead"      "no"   389   90         2   62         0
+   80  "test"      "Squamous"  "dead"      "no"    33   30         6   64         0
+   81  "test"      "Squamous"  "dead"      "no"    25   20        36   63         0
+   82  "test"      "Squamous"  "dead"      "no"   357   70        13   58         0
+   83  "test"      "Squamous"  "dead"      "no"   467   90         2   64         0
+   84  "test"      "Squamous"  "dead"      "yes"  201   80        28   52         0
+   85  "test"      "Squamous"  "dead"      "no"     1   50         7   35         0
+   86  "test"      "Squamous"  "dead"      "no"    30   70        11   63         0
+   87  "test"      "Squamous"  "dead"      "yes"   44   60        13   70         0
+   88  "test"      "Squamous"  "dead"      "no"   283   90         2   51         0
+   89  "test"      "Squamous"  "dead"      "yes"   15   50        13   40         0
+   90  "test"      "Small"     "dead"      "no"    25   30         2   69         0
+   91  "test"      "Small"     "censored"  "yes"  103   70        22   36         0
+   92  "test"      "Small"     "dead"      "no"    21   20         4   71         0
+   93  "test"      "Small"     "dead"      "no"    13   30         2   62         0
+   94  "test"      "Small"     "dead"      "no"    87   60         2   60         0
+   95  "test"      "Small"     "dead"      "yes"    2   40        36   44         0
+   96  "test"      "Small"     "dead"      "yes"   20   30         9   54         0
+   97  "test"      "Small"     "dead"      "no"     7   20        11   66         0
+   98  "test"      "Small"     "dead"      "no"    24   60         8   49         0
+   99  "test"      "Small"     "dead"      "no"    99   70         3   72         0
+  100  "test"      "Small"     "dead"      "no"     8   80         2   68         0
+
+The LIFETEST Procedure
+
+
+      Summary of the Number of Censored and Uncensored Values       
+
+ Stratum  therapy        Total    Failed  Censored  Percent Censored
+--------  ----------  --------  --------  --------  ----------------
+       1  "standard"        69         0        69            100.00
+       2  "test"            31         0        31            100.00
+   Total                   100         0       100            100.00
+
+       Rank Statistics        
+
+therapy     Log-Rank  Wilcoxon
+----------  --------  --------
+"standard"    0.0000    0.0000
+"test"        0.0000    0.0000
+
+Covariance Matrix for the Log-Rank Statistics
+
+therapy     "standard"    "test"
+----------  ----------  --------
+"standard"      0.0000    0.0000
+"test"          0.0000    0.0000
+
+Covariance Matrix for the Wilcoxon Statistics
+
+therapy     "standard"    "test"
+----------  ----------  --------
+"standard"      0.0000    0.0000
+"test"          0.0000    0.0000
+
+          Test of Equality over Strata          
+
+Test       Chi-Square        DF  Pr > Chi-Square
+---------  ----------  --------  ---------------
+Log-Rank       0.0000         1           1.0000
+Wilcoxon       0.0000         1           1.0000
+-2Log(LR)      0.0000         1           1.0000
+
+     The PHREG Procedure     
+      Model Information      
+
+Data Set            WORK.LUNG
+Dependent Variable  t        
+Censoring Variable  dead_int 
+Censoring Value(s)  0        
+Ties Handling       EFRON    
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+             Class Level Information              
+
+                            Design Variables
+Class     Value                                   
+--------  ----------  --------  --------  --------
+cell      "Adeno"            1         0         0
+          "Large"            0         1         0
+          "Small"            0         0         1
+          "Squamous"         0         0         0
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+     100         0       100            100.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L                0.000            0.000
+AIC                     0.000            0.000
+SBC                     0.000            0.000
+
+                          Analysis of Maximum Likelihood Estimates                           
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+---------  --------  --------  --------  --------------  ----------  ----------  ------------
+kps                         1   0.00000         0.15665      0.0000      1.0000         1.000
+cell       "ADENO"          1   0.00000        10.99450      0.0000      1.0000         1.000
+cell       "LARGE"          1   0.00000         8.81176      0.0000      1.0000         1.000
+cell       "SMALL"          1   0.00000         6.39734      0.0000      1.0000         1.000
+
+
+  Obs     therapy        cell        dead  prior    t  kps  diagtime  age  dead_int  cell_int
+-----  ----------  ----------  ----------  -----  ---  ---  --------  ---  --------  --------
+    1  "standard"  "Squamous"  "dead"      "no"    72   60         7   69         0         3
+    2  "standard"  "Squamous"  "dead"      "yes"  411   70         5   64         0         3
+    3  "standard"  "Squamous"  "dead"      "no"   228   60         3   38         0         3
+    4  "standard"  "Squamous"  "dead"      "yes"  126   60         9   63         0         3
+    5  "standard"  "Squamous"  "dead"      "yes"  118   70        11   65         0         3
+    6  "standard"  "Squamous"  "dead"      "no"    10   20         5   49         0         3
+    7  "standard"  "Squamous"  "dead"      "yes"   82   40        10   69         0         3
+    8  "standard"  "Squamous"  "dead"      "no"   110   80        29   68         0         3
+    9  "standard"  "Squamous"  "dead"      "no"   314   50        18   43         0         3
+   10  "standard"  "Squamous"  "censored"  "no"   100   70         6   70         0         3
+   11  "standard"  "Squamous"  "dead"      "no"    42   60         4   81         0         3
+   12  "standard"  "Squamous"  "dead"      "yes"    8   40        58   63         0         3
+   13  "standard"  "Squamous"  "dead"      "no"   144   30         4   63         0         3
+   14  "standard"  "Squamous"  "censored"  "yes"   25   80         9   52         0         3
+   15  "standard"  "Squamous"  "dead"      "yes"   11   70        11   48         0         3
+   16  "standard"  "Small"     "dead"      "no"    30   60         3   61         0         3
+   17  "standard"  "Small"     "dead"      "no"   384   60         9   42         0         3
+   18  "standard"  "Small"     "dead"      "no"     4   40         2   35         0         3
+   19  "standard"  "Small"     "dead"      "yes"   54   80         4   63         0         3
+   20  "standard"  "Small"     "dead"      "no"    13   60         4   56         0         3
+   21  "standard"  "Small"     "censored"  "no"   123   40         3   55         0         3
+   22  "standard"  "Small"     "censored"  "no"    97   60         5   67         0         3
+   23  "standard"  "Small"     "dead"      "yes"  153   60        14   63         0         3
+   24  "standard"  "Small"     "dead"      "no"    59   30         2   65         0         3
+   25  "standard"  "Small"     "dead"      "no"   117   80         3   46         0         3
+   26  "standard"  "Small"     "dead"      "yes"   16   30         4   53         0         3
+   27  "standard"  "Small"     "dead"      "no"   151   50        12   69         0         3
+   28  "standard"  "Small"     "dead"      "no"    22   60         4   68         0         3
+   29  "standard"  "Small"     "dead"      "yes"   56   80        12   43         0         3
+   30  "standard"  "Small"     "dead"      "yes"   21   40         2   55         0         3
+   31  "standard"  "Small"     "dead"      "no"    18   20        15   42         0         3
+   32  "standard"  "Small"     "dead"      "no"   139   80         2   64         0         3
+   33  "standard"  "Small"     "dead"      "no"    20   30         5   65         0         3
+   34  "standard"  "Small"     "dead"      "no"    31   75         3   65         0         3
+   35  "standard"  "Small"     "dead"      "no"    52   70         2   55         0         3
+   36  "standard"  "Small"     "dead"      "yes"  287   60        25   66         0         3
+   37  "standard"  "Small"     "dead"      "no"    18   30         4   60         0         3
+   38  "standard"  "Small"     "dead"      "no"    51   60         1   67         0         3
+   39  "standard"  "Small"     "dead"      "no"   122   80        28   53         0         3
+   40  "standard"  "Small"     "dead"      "no"    27   60         8   62         0         3
+   41  "standard"  "Small"     "dead"      "no"    54   70         1   67         0         3
+   42  "standard"  "Small"     "dead"      "no"     7   50         7   72         0         3
+   43  "standard"  "Small"     "dead"      "no"    63   50        11   48         0         3
+   44  "standard"  "Small"     "dead"      "no"   392   40         4   68         0         3
+   45  "standard"  "Small"     "dead"      "yes"   10   40        23   67         0         3
+   46  "standard"  "Adeno"     "dead"      "yes"    8   20        19   61         0         3
+   47  "standard"  "Adeno"     "dead"      "no"    92   70        10   60         0         3
+   48  "standard"  "Adeno"     "dead"      "no"    35   40         6   62         0         3
+   49  "standard"  "Adeno"     "dead"      "no"   117   80         2   38         0         3
+   50  "standard"  "Adeno"     "dead"      "no"   132   80         5   50         0         3
+   51  "standard"  "Adeno"     "dead"      "yes"   12   50         4   63         0         3
+   52  "standard"  "Adeno"     "dead"      "no"   162   80         5   64         0         3
+   53  "standard"  "Adeno"     "dead"      "no"     3   30         3   43         0         3
+   54  "standard"  "Adeno"     "dead"      "no"    95   80         4   34         0         3
+   55  "standard"  "Large"     "dead"      "yes"  177   50        16   66         0         3
+   56  "standard"  "Large"     "dead"      "no"   162   80         5   62         0         3
+   57  "standard"  "Large"     "dead"      "no"   216   50        15   52         0         3
+   58  "standard"  "Large"     "dead"      "no"   553   70         2   47         0         3
+   59  "standard"  "Large"     "dead"      "no"   278   60        12   63         0         3
+   60  "standard"  "Large"     "dead"      "yes"   12   40        12   68         0         3
+   61  "standard"  "Large"     "dead"      "no"   260   80         5   45         0         3
+   62  "standard"  "Large"     "dead"      "yes"  200   80        12   41         0         3
+   63  "standard"  "Large"     "dead"      "no"   156   70         2   66         0         3
+   64  "standard"  "Large"     "censored"  "no"   182   90         2   62         0         3
+   65  "standard"  "Large"     "dead"      "no"   143   90         8   60         0         3
+   66  "standard"  "Large"     "dead"      "no"   105   80        11   66         0         3
+   67  "standard"  "Large"     "dead"      "no"   103   80         5   38         0         3
+   68  "standard"  "Large"     "dead"      "yes"  250   70         8   53         0         3
+   69  "standard"  "Large"     "dead"      "yes"  100   60        13   37         0         3
+   70  "test"      "Squamous"  "dead"      "yes"  999   90        12   54         0         3
+   71  "test"      "Squamous"  "dead"      "no"   112   80         6   60         0         3
+   72  "test"      "Squamous"  "censored"  "no"    87   80         3   48         0         3
+   73  "test"      "Squamous"  "censored"  "yes"  231   50         8   52         0         3
+   74  "test"      "Squamous"  "dead"      "no"   242   50         1   70         0         3
+   75  "test"      "Squamous"  "dead"      "yes"  991   70         7   50         0         3
+   76  "test"      "Squamous"  "dead"      "no"   111   70         3   62         0         3
+   77  "test"      "Squamous"  "dead"      "yes"    1   20        21   65         0         3
+   78  "test"      "Squamous"  "dead"      "no"   587   60         3   58         0         3
+   79  "test"      "Squamous"  "dead"      "no"   389   90         2   62         0         3
+   80  "test"      "Squamous"  "dead"      "no"    33   30         6   64         0         3
+   81  "test"      "Squamous"  "dead"      "no"    25   20        36   63         0         3
+   82  "test"      "Squamous"  "dead"      "no"   357   70        13   58         0         3
+   83  "test"      "Squamous"  "dead"      "no"   467   90         2   64         0         3
+   84  "test"      "Squamous"  "dead"      "yes"  201   80        28   52         0         3
+   85  "test"      "Squamous"  "dead"      "no"     1   50         7   35         0         3
+   86  "test"      "Squamous"  "dead"      "no"    30   70        11   63         0         3
+   87  "test"      "Squamous"  "dead"      "yes"   44   60        13   70         0         3
+   88  "test"      "Squamous"  "dead"      "no"   283   90         2   51         0         3
+   89  "test"      "Squamous"  "dead"      "yes"   15   50        13   40         0         3
+   90  "test"      "Small"     "dead"      "no"    25   30         2   69         0         3
+   91  "test"      "Small"     "censored"  "yes"  103   70        22   36         0         3
+   92  "test"      "Small"     "dead"      "no"    21   20         4   71         0         3
+   93  "test"      "Small"     "dead"      "no"    13   30         2   62         0         3
+   94  "test"      "Small"     "dead"      "no"    87   60         2   60         0         3
+   95  "test"      "Small"     "dead"      "yes"    2   40        36   44         0         3
+   96  "test"      "Small"     "dead"      "yes"   20   30         9   54         0         3
+   97  "test"      "Small"     "dead"      "no"     7   20        11   66         0         3
+   98  "test"      "Small"     "dead"      "no"    24   60         8   49         0         3
+   99  "test"      "Small"     "dead"      "no"    99   70         3   72         0         3
+  100  "test"      "Small"     "dead"      "no"     8   80         2   68         0         3
+
+     The PHREG Procedure      
+      Model Information       
+
+Data Set            WORK.LUNG2
+Dependent Variable  t         
+Censoring Variable  dead_int  
+Censoring Value(s)  0         
+Ties Handling       EFRON     
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+Class Level Information
+
+Class     Value   
+--------  --------
+cell_int  3       
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+     100         0       100            100.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L                0.000            0.000
+AIC                     0.000            0.000
+SBC                     0.000            0.000
+
+                     Analysis of Maximum Likelihood Estimates                      
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+---------  --------  --------  --------------  ----------  ----------  ------------
+kps               1   0.00000         0.15665      0.0000      1.0000         1.000
+
+     The PHREG Procedure      
+      Model Information       
+
+Data Set            WORK.LUNG2
+Dependent Variable  t         
+Censoring Variable  dead_int  
+Censoring Value(s)  0         
+Ties Handling       EFRON     
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+Class Level Information
+
+Class     Value   
+--------  --------
+cell_int  3       
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+     100         0       100            100.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L                0.000            0.000
+AIC                     0.000            0.000
+SBC                     0.000            0.000
+
+                     Analysis of Maximum Likelihood Estimates                      
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+---------  --------  --------  --------------  ----------  ----------  ------------
+kps               1   0.00000         0.15665      0.0000      1.0000         1.000
+
+Covariance Matrix of Parameter Estimates
+
+Parameter           kps
+---------  ------------
+kps        0.0245397252
+

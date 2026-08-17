@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T00:00:00Z",
+  "_captured_run_id": "r_d06e74439b664e1498fd0cbbd3ada6ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lymph (43 rows, 4 columns).",
+    "NOTE: PROC LIFETEST completed.",
+    "NOTE: PROC PRINT completed: 26 observations printed, 13 variables",
+    "NOTE: PROC SGPLOT data=a2"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

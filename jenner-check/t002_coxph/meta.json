@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_coxph",
+  "source_file": "CoxPH.sas",
+  "source_blob_sha": "7b160753b011da662c9882c31c73d99b0e698ba5",
+  "source_commit": "fdf0259f5cb68b1ee58777dbc64c474b133e8db9",
+  "notes": "VA lung cancer Cox proportional hazards presentation: data load/preprocessing, one PROC LIFETEST (Kaplan-Meier by therapy), and the final PROC PHREG model with baseline survival output. The original filename/PROC IMPORT pulled valung.csv from a URL; since the shipped runner uploads only script text, that step is replaced with an inline DATALINES load of the same 137-row valung.csv this repo ships. Trimmed to stay inside the hosted API's per-run time budget: dropped the backward-selection PHREG refit, the PROC GPLOT distribution-shape/baseline-survival plots, and the PROC PHREG ASSESS/resample proportional-hazards check (the heaviest step). Also swapped TIES=EXACT to TIES=EFRON on the three PROC PHREG calls kept in this bundle -- Jenner currently refuses TIES=EXACT (Kalbfleisch-Prentice exact marginal likelihood) as a deliberate, already-tracked gap rather than silently substitute a different tie-handling method; EFRON is the other partial-likelihood method the author already fits earlier in the full, unmodified script."
+}
