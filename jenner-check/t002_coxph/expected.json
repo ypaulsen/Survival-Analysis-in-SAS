@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T00:00:00Z",
+  "_captured_run_id": "r_05e4d4511ff24528b2a4474cd186840e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote valung (100 rows, 8 columns).",
+    "NOTE: PROC LIFETEST completed.",
+    "NOTE: PROC PHREG using Python wrapper",
+    "NOTE: PROC PRINT completed: 100 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
